@@ -1,0 +1,156 @@
+import type { Terjemahan } from '../../../inti/lib/bahasa.js'
+import type { lessonO42 } from '../o42-kamera.js'
+
+export const lessonO42En = {
+  node: 'opt.O42',
+  title: 'Cameras and Phone Cameras',
+  judulLatihan: 'Exercise: Camera, Eye, and Phone Camera',
+  pengait: 'A camera photographs a flower just in front of it, then a distant mountain, and both come out sharp. Its lens is hard glass that cannot bend.',
+  peraga: {
+    label: 'Demo: A Dark Box with a Lens',
+    pemicu: 'The camera is already sharp for the mountain. Now the subject is a flower 50 cm in front of it. To bring it into focus, the camera…',
+    opsiTebakan: [
+      { id: 'lengkung', teks: 'bends its lens, like an eye' },
+      { id: 'menjauh', teks: 'moves the lens a little away from the sensor' },
+      { id: 'mendekat', teks: 'moves the lens a little towards the sensor' },
+      { id: 'tidak-perlu', teks: 'does nothing; a camera lens is always sharp' },
+    ],
+    umpanBalikTebakan: {
+      lengkung: 'That is how the eye does it (#29). Camera glass is hard; it has to use another way.',
+      menjauh: 'Yes. Turn the ring and find out how far.',
+      mendekat: 'Wrong direction. Remember #27: an approaching object makes the image run away from the lens.',
+      'tidak-perlu': 'A phone camera does feel that way, because it focuses itself. Look at the photo of the flower before the ring is turned.',
+    },
+    judulHasilTepat: 'Your guess was right',
+    judulHasilMeleset: 'It turns out the lens moves away from the sensor',
+    tabKamera: 'Camera f = 50 mm',
+    tabHp: 'Phone camera f = 4 mm',
+    labelCincin: 'Focus ring (lens–sensor)',
+    labelCincinHp: 'Phone lens moved by',
+    labelDiafragma: 'Aperture (opening diameter)',
+    labelGambar: 'Side view of a camera: lens, dark box, and sensor',
+    labelFoto: 'Photo on the sensor',
+    labelSensor: 'sensor',
+    labelLensa: 'lens',
+    bunga: 'flower 50 cm',
+    gunung: 'distant mountain',
+    tantangan: 'Bring the flower into focus.',
+    tercapai: 'The flower is sharp.',
+    perbandingan: 'Eye: fixed distance, P changes. Camera: fixed P, the distance changes. Same equation.',
+    langkahDiafragma: 'Now close down the aperture. Watch how bright the photo is and how big the flower is in it.',
+    diafragmaCatatan: 'The photo gets darker, the flower stays the same size in the photo, and the mountain behind becomes sharper too. The aperture controls light, like the card in #25, not the size of the image.',
+    langkahHp: 'Finally, open the phone camera tab.',
+    kartuJebakan: 'For a phone camera almost everything is "far away" (the image is always ≈ f). Autofocus hides the distance, and a phone combines several cameras and processes the photo (artificial background blur). Do not use a phone camera to check the lens equation.',
+    hpCatatan: 'The mountain is sharp at 4.000 mm. For a flower at 50 cm the lens only has to move about 32 μm, thinner than a hair (±70 μm).',
+    labelUkuranBunga: 'flower height in the photo',
+    ringkasan: {
+      jarak: 'Lens to sensor',
+      bungaTajam: 'The flower is sharp.',
+      bungaKabur: 'The flower is blurred.',
+    },
+  },
+  sesudahPeraga: [
+    'A camera is the pinhole box from #7 with the hole replaced by a lens: a big hole that still gives a sharp picture. The lens forms a real, upside-down image on the sensor. Glass cannot change shape like the eye\'s lens, so a camera focuses another way: by moving the lens. The equation is the same, V′ = V + P. For a distant object, V is almost zero and the image lands at f. For a nearby flower, V is negative, V′ is smaller, and the image lands further back, so the lens must move forward. The eye changes P; the camera changes the distance.',
+    'The aperture controls how much light gets in, not the size of the image, like the card in #25. A phone camera has a very strong lens (f about 4 mm). Almost everything is "far away" for it, and its lens moves only a few tens of micrometres. A phone also combines several cameras and processes its photos, so it is not an honest tool for testing the lens equation.',
+  ],
+  description: 'Guess first, turn the focus ring until the flower is sharp, close down the aperture, then compare with a phone camera.',
+  latihan: [
+    {
+      kind: 'num-satuan',
+      id: 'num-lensa-sensor',
+      judul: 'Lens-to-Sensor Distance',
+      prompt: 'A camera with an f = 50 mm (+20 D) lens photographs someone 1.0 m away. What is the lens-to-sensor distance when the photo is sharp?',
+      soal: {
+        nilai: 52.63,
+        satuan: 'mm',
+        toleransiRelatif: 0.02,
+        jebakan: [
+          { nilai: 50, toleransiRelatif: 0.001, miskonsepsi: 'mis.bayangan-selalu-di-F', pesan: 'That is for a very distant object. A person 1 m away sends a spreading beam, so the image lands a little behind f.' },
+          { nilai: 47.62, toleransiRelatif: 0.005, miskonsepsi: 'mis.tanda-V', pesan: 'The sign of V is flipped. The beam from the person spreads, so V = −1.0 D and V′ = −1 + 20 = 19 D.' },
+          { nilai: 19, toleransiRelatif: 0.001, miskonsepsi: 'mis.lupa-membalik', pesan: '19 D is V′. The distance is its reciprocal: 1/19 m.' },
+          { nilai: 0.019, toleransiRelatif: 0.001, miskonsepsi: 'mis.lupa-membalik', pesan: '19 D is V′. The distance is its reciprocal: 1/19 m.' },
+        ],
+      },
+    },
+    {
+      kind: 'pg',
+      id: 'pg-diafragma',
+      judul: 'The Aperture',
+      prompt: "A photographer closes down the aperture without moving anything. The person's image on the sensor…",
+      opsi: [
+        {
+          id: 'mengecil',
+          teks: 'shrinks',
+          benar: false,
+          miskonsepsi: 'mis.bukaan-mengubah-ukuran',
+          umpanBalik: 'The image size is set by where the rays meet, and that does not change. The aperture only removes some of the rays from each point, like the card in #25.',
+        },
+        { id: 'sama-gelap', teks: 'stays the same size, only darker', benar: true },
+        {
+          id: 'membesar',
+          teks: 'grows',
+          benar: false,
+          miskonsepsi: 'mis.bukaan-mengubah-ukuran',
+          umpanBalik: 'The image size is set by where the rays meet, and that does not change. The aperture only removes some of the rays from each point, like the card in #25.',
+        },
+        {
+          id: 'separuh',
+          teks: 'loses half of itself',
+          benar: false,
+          miskonsepsi: 'mis.tutup-lensa-hilang-separuh',
+          umpanBalik: 'Remember #25: covering part of a lens does not erase part of the image.',
+        },
+      ],
+    },
+    {
+      kind: 'num-satuan',
+      id: 'num-geser-hp',
+      judul: 'How Far a Phone Lens Moves',
+      prompt: 'A phone camera lens has f = 4.0 mm (+250 D). For a very distant object the lens-to-sensor distance is 4.000 mm. How many micrometres must the lens move to photograph text 40 cm away?',
+      soal: {
+        nilai: 40.4,
+        satuan: 'μm',
+        toleransiRelatif: 0.03,
+        pesanBenar: 'A 50 mm camera would have to move 7.1 mm for the same text, almost 180 times further.',
+        jebakan: [
+          { nilai: 4040, toleransiRelatif: 0.01, miskonsepsi: 'mis.jarak-bukan-geseran', pesan: 'That is the whole lens-to-sensor distance. The question asks how far it moves from 4.000 mm.' },
+          { nilai: 0, miskonsepsi: 'mis.terlalu-dibulatkan', pesan: 'If 4.04 is rounded to 4.0, the movement disappears. Keep four digits.' },
+        ],
+      },
+    },
+    {
+      kind: 'cocok',
+      id: 'cocok-mata-kamera',
+      judul: 'Eye and Camera',
+      prompt: 'Match each part of the eye with its counterpart in a camera.',
+      golongan: [
+        { id: 'sensor', teks: 'sensor' },
+        { id: 'diafragma', teks: 'aperture' },
+        { id: 'cincin', teks: 'focus ring (lens moved)' },
+        { id: 'lensa', teks: 'camera lens' },
+        { id: 'zoom', teks: 'zoom' },
+      ],
+      butir: [
+        { id: 'retina', teks: 'retina', kunci: 'sensor' },
+        { id: 'pupil', teks: 'pupil (set by the iris)', kunci: 'diafragma' },
+        {
+          id: 'akomodasi',
+          teks: 'lens changing its power (accommodation)',
+          kunci: 'cincin',
+          umpanBalik: {
+            zoom: 'Zoom changes how large the scene is in the photo. Accommodation only sharpens, like the focus ring.',
+            lensa: 'A camera lens does not change power to focus; its distance changes. The counterpart of accommodation is the focus ring, even though it works differently.',
+          },
+        },
+        { id: 'kornea-lensa', teks: 'cornea + lens', kunci: 'lensa' },
+      ],
+    },
+  ],
+  explanation:
+    'A camera and an eye use the same equation, x′ = 1/(V + P), but focus in different ways: the eye changes P, the camera changes the lens-to-sensor distance. For a 50 mm camera, text at 40 cm needs 57.1 mm, so the lens moves 7.1 mm; a phone camera for the same text moves only 40.4 μm, almost 180 times less. The aperture only controls light.',
+  eksperimenRumah: {
+    langkah:
+      'Open the details or info of a photo from your phone\'s main camera and look for "focal length". It is usually 4–7 mm. If it says "equivalent 26 mm", that is the 35 mm film equivalent, not the real f. Then lock the zoom at 1×, turn off portrait mode, use the main camera, and photograph a door from 2 m and from 4 m. Measure the height of the door on screen in both photos: a ratio of about 1.6–2.4 is reasonable, because with a fixed f the image size goes as 1/distance. Careful: a phone can quietly switch cameras.',
+    keselamatan: 'Never photograph or aim at the sun directly: it damages the sensor, and looking at it through the screen or viewfinder harms your eyes.',
+  },
+} as const satisfies Terjemahan<typeof lessonO42>
