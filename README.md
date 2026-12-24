@@ -29,7 +29,7 @@ Rilis pertama berisi **satu rantai vertikal utuh: optika geometris**, dari kamar
 
 Seperti Belajar Matematika, situs ini tidak menjalankan kode. Latihannya berupa **peraga cahaya interaktif**: mematikan lampu dan memutar senter, menggeser cermin, memiringkan laser di kolam, memindah lilin di depan lensa. Setiap sinar dihitung oleh penelusur sinar 2D sendiri dengan hukum yang sama dengan yang dipelajari, dan semuanya berjalan 100% di browser.
 
-Bagian dari [ekosistem disinauni](https://disinauni.my.id) bersama [Belajar C++](https://github.com/disinauni/belajar-cpp), [Belajar Python](https://github.com/disinauni/belajar-python), [Belajar SQL](https://github.com/disinauni/belajar-sql), [Belajar Golang](https://github.com/disinauni/belajar-golang), [Belajar Rust](https://github.com/disinauni/belajar-rust), dan [Belajar Matematika](https://github.com/disinauni/belajar-matematika).
+Bagian dari [ekosistem disinauni](https://disinauni.my.id) bersama [Belajar C++](https://github.com/disinauni/belajar-cpp), [Belajar Python](https://github.com/disinauni/belajar-python), [Belajar SQL](https://github.com/disinauni/belajar-sql), [Belajar Golang](https://github.com/disinauni/belajar-golang), [Belajar Rust](https://github.com/disinauni/belajar-rust), [Belajar Matematika](https://github.com/disinauni/belajar-matematika), dan [Belajar Logika](https://github.com/disinauni/belajar-logika).
 
 ---
 
