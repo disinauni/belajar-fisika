@@ -22,3 +22,4 @@ Semua perubahan penting pada proyek belajar-fisika dicatat di file ini. Format m
 - CSP `font-src` kini mengizinkan `data:`, sehingga font KaTeX yang dibundel sebagai data URI (KaTeX_Size3, untuk kurung besar) tidak lagi diblokir di produksi.
 - Judul unit yang panjang di sidebar (mis. "Eyes, Curved Mirrors, and Optical Instruments") kini turun baris alih-alih mendorong tombol panah keluar dan memunculkan gulir horizontal di sidebar.
 - Ikon merek di footer masih pohon pilihan milik belajar-matematika (sisa penyalinan kerangka); kini lensa cembung yang sama dengan header.
+- `theme_color` di `manifest.json` masih ungu milik belajar-matematika (sisa penyalinan kerangka); kini emerald `#047857`, sama dengan `theme-color` di halaman, sehingga bilah judul saat dipasang sebagai aplikasi berwarna benar.
