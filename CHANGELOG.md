@@ -20,3 +20,4 @@ Semua perubahan penting pada proyek belajar-fisika dicatat di file ini. Format m
 
 ### Fixed
 - CSP `font-src` kini mengizinkan `data:`, sehingga font KaTeX yang dibundel sebagai data URI (KaTeX_Size3, untuk kurung besar) tidak lagi diblokir di produksi.
+- Judul unit yang panjang di sidebar (mis. "Eyes, Curved Mirrors, and Optical Instruments") kini turun baris alih-alih mendorong tombol panah keluar dan memunculkan gulir horizontal di sidebar.
