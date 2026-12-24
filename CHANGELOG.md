@@ -5,6 +5,7 @@ Semua perubahan penting pada proyek belajar-fisika dicatat di file ini. Format m
 ## [Unreleased]
 
 ### Added
+- Live di `belajar-fisika.disinauni.my.id`; README kini menautkan domain tersebut (badge Deploy, bagian Deployment, footer).
 - Kerangka situs keluarga `belajar-*` (Astro v7, React islands, TypeScript strict, Tailwind v4, i18n `/id/` + `/en/`, mode gelap, progres di localStorage), disalin dari belajar-matematika lalu diganti identitasnya: kunci localStorage `belajar-fisika-*`, URL, manifest, dan teks situs.
 - **Rantai v1: Optika Geometris**, 36 lesson × ID/EN dalam 5 unit: Cahaya Berjalan Lurus (#1–#7), Normal, Sudut, dan Cermin Datar (#8–#14), Pembiasan (#15–#21), Lensa (#22–#28), serta Mata, Cermin Lengkung, dan Alat Optik (#29–#36). Lingkarannya ditutup oleh teleskop dua lensa (#36), yang kembali ke kamera lubang jarum (#7). Setiap lesson dibangun dan diuji dulu di riset-prototype (`peraga-fisika/`) lalu disalin 1:1 ke `src/inti/` dan `src/optika/`.
 - Penelusur sinar 2D sendiri (`src/optika/lib/sinar.ts`): cermin datar dan lengkung, pembiasan Snell dengan pemantulan sempurna, lensa tipis ideal, dispersi per warna. Deterministik dan tanpa mesin fisika permainan, jadi setiap sinar yang tampil dihitung dengan hukum yang sama dengan yang dipelajari.
@@ -16,3 +17,6 @@ Semua perubahan penting pada proyek belajar-fisika dicatat di file ini. Format m
 - Tes penjaga yang gagal bila masih ada rujukan situs asal (belajar-matematika, kombinatorika) di kode, manifest, atau konfigurasi.
 - Branding sendiri: favicon dan og-image hijau zamrud dengan ikon lensa cembung (tiga sinar sejajar bertemu di titik fokus kuning), ilustrasi beranda lensa dan fokus.
 - CI (typecheck, unit test, build, e2e) dan `vercel.json` dengan security headers.
+
+### Fixed
+- CSP `font-src` kini mengizinkan `data:`, sehingga font KaTeX yang dibundel sebagai data URI (KaTeX_Size3, untuk kurung besar) tidak lagi diblokir di produksi.
