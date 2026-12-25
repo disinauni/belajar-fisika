@@ -18,6 +18,7 @@ Semua perubahan penting pada proyek belajar-fisika dicatat di file ini. Format m
 - Branding sendiri: favicon dan og-image hijau zamrud dengan ikon lensa cembung (tiga sinar sejajar bertemu di titik fokus kuning), ilustrasi beranda lensa dan fokus.
 - CI (typecheck, unit test, build, e2e) dan `vercel.json` dengan security headers.
 - README: [Belajar Logika](https://github.com/disinauni/belajar-logika) ditambahkan ke daftar situs saudara di paragraf ekosistem disinauni.
+- README: [Belajar Algoritma](https://github.com/disinauni/belajar-algoritma) ditambahkan ke daftar situs saudara di paragraf ekosistem disinauni.
 
 ### Fixed
 - CSP `font-src` kini mengizinkan `data:`, sehingga font KaTeX yang dibundel sebagai data URI (KaTeX_Size3, untuk kurung besar) tidak lagi diblokir di produksi.
